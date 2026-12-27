@@ -1,5 +1,6 @@
 """Builds part-1-audio.mp3: original soft music + small sound effects + any voices found in voices/<id>.wav|mp3."""
 import numpy as np, subprocess, json, os, wave, glob
+MUSIC=.2  # background music level (was .5)
 H=os.path.dirname(os.path.abspath(__file__)); R=44100; N=60*R; M=np.zeros((N,2)); rng=np.random.default_rng(3)
 cues=json.loads(subprocess.check_output(["node","-e","console.log(JSON.stringify(require(process.argv[1]).CUES))",H+"/part-1.js"]))
 def add(x,t,v=1,pan=0,buf=None):
@@ -47,6 +48,6 @@ for id,a,b,*_ in cues:
     x=x/np.sqrt((x[np.abs(x)>.02]**2).mean())*.16; add(x,a,1,0,V); got+=1
     print(id,f"voice {len(x)/R:.1f}s, slot {b-a:.1f}s")
 e=np.convolve(np.abs(V[:,0]),np.ones(R//3)/(R//3),"same"); duck=1-.6*np.minimum(1,e/.03)
-X=W*.5*duck[:,None]+F*duck[:,None]+V; X*=np.minimum(1,(60-np.arange(N)/R)/1.2)[:,None]; X=np.tanh(X*(1.0 if got else 1.25)); X*=.89/max(.89,np.abs(X).max())
+X=W*MUSIC*duck[:,None]+F*duck[:,None]+V; X*=np.minimum(1,(60-np.arange(N)/R)/1.2)[:,None]; X=np.tanh(X*1.0); X*=.89/max(.89,np.abs(X).max())
 with wave.open("/tmp/mix.wav","wb") as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(R); w.writeframes((X*32767).astype("<i2").tobytes())
 subprocess.check_call(["ffmpeg","-loglevel","error","-y","-i","/tmp/mix.wav","-b:a","192k",H+"/part-1-audio.mp3"]); print("voices used:",got,"peak",np.abs(X).max(),"rms",np.sqrt((X**2).mean()))
