@@ -1,67 +1,75 @@
 1
-00:00:00,300 --> 00:00:05,313
-Ako si Lila. Kinse anyos ako nang mag-sink in sa
+00:00:00,800 --> 00:00:01,910
+Ako si Lila.
 
 2
-00:00:05,313 --> 00:00:09,700
-akin ang totoo: lumaki akong wala si Mama.
+00:00:01,910 --> 00:00:05,426
+Kinse anyos ako nang mag-sink in sa akin ang totoo:
 
 3
-00:00:10,300 --> 00:00:15,273
-Kakaisang taon ko pa lang nang mag-abroad siya.
+00:00:05,426 --> 00:00:07,400
+lumaki akong wala si Mama.
 
 4
-00:00:15,573 --> 00:00:19,700
-Para sa ’yo ’to, anak. Babalik si Mama.
+00:00:10,500 --> 00:00:14,000
+Kakaisang taon ko pa lang nang mag-abroad siya.
 
 5
-00:00:20,300 --> 00:00:23,591
-Naiwan ako kay Papa, at nakitira
+00:00:14,500 --> 00:00:16,292
+Para sa ’yo ’to, anak.
 
 6
-00:00:23,591 --> 00:00:26,266
-kami sa mga magulang niya.
+00:00:16,292 --> 00:00:17,700
+Babalik si Mama.
 
 7
-00:00:26,566 --> 00:00:29,700
-Halika na, apo. Kakain na tayo.
+00:00:20,500 --> 00:00:22,134
+Naiwan ako kay Papa,
 
 8
-00:00:30,300 --> 00:00:34,077
-Siya ang nag-aasikaso ng gamit ko sa
+00:00:22,134 --> 00:00:24,900
+at nakitira kami sa mga magulang niya.
 
 9
-00:00:34,077 --> 00:00:37,539
-school, at nagbabalot ng baon ko.
+00:00:25,500 --> 00:00:26,850
+Halika na, apo.
 
 10
-00:00:37,839 --> 00:00:39,700
-Ubusin mo ’to, ha?
+00:00:26,850 --> 00:00:28,200
+Kakain na tayo.
 
 11
-00:00:40,300 --> 00:00:43,488
-Kahit lalaki siya, natuto siyang
+00:00:30,500 --> 00:00:33,648
+Siya ang nag-aasikaso ng gamit ko sa school,
 
 12
-00:00:43,488 --> 00:00:45,580
-mag-ipit ng buhok ko.
+00:00:33,648 --> 00:00:35,600
+at nagbabalot ng baon ko.
 
 13
-00:00:45,880 --> 00:00:47,738
-Ayan! Pantay na ba?
+00:00:36,700 --> 00:00:38,500
+Ubusin mo ’to, ha?
 
 14
-00:00:48,038 --> 00:00:49,700
-Tabingi po, Papa!
+00:00:40,400 --> 00:00:44,400
+Kahit lalaki siya, natuto siyang mag-ipit ng buhok ko.
 
 15
-00:00:50,300 --> 00:00:53,857
-Tuwing Family Day, kumpleto ang pamilya ng
+00:00:45,200 --> 00:00:46,900
+Ayan! Pantay na ba?
 
 16
-00:00:53,857 --> 00:00:57,414
-mga kaklase ko. Ako, hindi. Pero masaya pa
+00:00:47,300 --> 00:00:48,700
+Tabingi po, Papa!
 
 17
-00:00:57,414 --> 00:00:59,700
-rin ako, kasi may Papa ako.
+00:00:50,400 --> 00:00:54,369
+Tuwing Family Day, kumpleto ang pamilya ng mga kaklase ko.
+
+18
+00:00:54,369 --> 00:00:55,423
+Ako, hindi.
+
+19
+00:00:55,423 --> 00:00:58,400
+Pero masaya pa rin ako, kasi may Papa ako.
