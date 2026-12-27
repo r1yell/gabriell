@@ -1,20 +1,20 @@
 // Part 1 "Ang Pag-alis": frame(t) returns the whole picture at time t (seconds).
-// Cue: [id, start, end, speaker, subtitle chunks]. Change the times here when the recorded voices are ready.
+// Cue: [id, start, end, speaker, [[subtitle, start, end]], mouth level 0-9 at 24 fps]. Times come from the recorded voices.
 const CUES=[
-["P1-S1-L1",.8,7.4,"",["Ako si Lila.","Kinse anyos ako nang mag-sink in sa akin ang totoo:","lumaki akong wala si Mama."]],
-["P1-S2-L1",10.5,14,"",["Kakaisang taon ko pa lang nang mag-abroad siya."]],
-["P1-S2-L2",14.5,17.7,"mama",["Para sa ’yo ’to, anak.","Babalik si Mama."]],
-["P1-S3-L1",20.5,24.9,"",["Naiwan ako kay Papa,","at nakitira kami sa mga magulang niya."]],
-["P1-S3-L2",25.5,28.2,"inay",["Halika na, apo.","Kakain na tayo."]],
-["P1-S4-L1",30.5,35.6,"",["Siya ang nag-aasikaso ng gamit ko sa school,","at nagbabalot ng baon ko."]],
-["P1-S4-L2",36.7,38.5,"papa",["Ubusin mo ’to, ha?"]],
-["P1-S5-L1",40.4,44.4,"",["Kahit lalaki siya, natuto siyang mag-ipit ng buhok ko."]],
-["P1-S5-L2",45.2,46.9,"papa",["Ayan! Pantay na ba?"]],
-["P1-S5-L3",47.3,48.7,"lila",["Tabingi po, Papa!"]],
-["P1-S6-L1",50.4,58.4,"",["Tuwing Family Day, kumpleto ang pamilya ng mga kaklase ko.","Ako, hindi.","Pero masaya pa rin ako, kasi may Papa ako."]]];
+["P1-S1-L1", 0.8, 7.05, "", [["Ako si Lila.", 0.8, 1.59], ["Kinse anyos ako nang mag-sink in sa akin ang totoo:", 2.04, 5.0], ["lumaki akong wala si Mama.", 5.4, 7.05]],"340186234956468410000000000000396533499556677325401997666694123755104874227334542029654304204414542000000000000598895008998604764365457542245443223210"],
+["P1-S2-L1", 10.5, 13.06, "", [["Kakaisang taon ko pa lang nang mag-abroad siya.", 10.5, 13.06]],"38400699754337430599635765127219667755565556832362267311254100"],
+["P1-S2-L2", 14.5, 17.12, "mama", [["Para sa ’yo ’to, anak.", 14.5, 15.75], ["Babalik si Mama.", 16.11, 17.12]],"498778675239778861059986776640000000000897468778122776765765110"],
+["P1-S3-L1", 20.5, 24.45, "", [["Naiwan ako kay Papa,", 20.5, 21.95], ["at nakitira kami sa mga magulang niya.", 22.2, 24.45]],"16868999868776401673066304740079310000000584027740460394650165799732789756645432488765333443100"],
+["P1-S3-L2", 25.5, 28.07, "inay", [["Halika na, apo.", 25.5, 26.56], ["Kakain na tayo.", 26.86, 28.07]],"38869700556653455105974100000000057501899478877620897677663100"],
+["P1-S4-L1", 30.5, 35.35, "", [["Siya ang nag-aasikaso ng gamit ko sa school,", 30.5, 33.3], ["at nagbabalot ng baon ko.", 33.49, 35.35]],"111146999996666872465552382068763159776684977610196236563220037531000000388303996218764168665673036332654421100264100"],
+["P1-S4-L2", 36.7, 38.15, "papa", [["Ubusin mo ’to, ha?", 36.7, 38.15]],"15522999411876775203563100003431000"],
+["P1-S5-L1", 40.4, 43.63, "", [["Kahit lalaki siya, natuto siyang mag-ipit ng buhok ko.", 40.4, 43.63]],"398765781287665310321397630000006920999016223534452125305920574422531100002200"],
+["P1-S5-L2", 45.1, 46.25, "papa", [["Ayan! Pantay na ba?", 45.1, 46.25]],"2688899507752497765522553210"],
+["P1-S5-L3", 47.3, 48.24, "lila", [["Tabingi po, Papa!", 47.3, 48.24]],"39738673093055303654200"],
+["P1-S6-L1", 50.4, 58.05, "", [["Tuwing Family Day, kumpleto ang pamilya ng mga kaklase ko.", 50.4, 53.94], ["Ako, hindi.", 54.23, 54.98], ["Pero masaya pa rin ako, kasi may Papa ako.", 55.38, 58.05]],"2999854066687576116654310000029651069787107745211754687779765654443114002442224202410000000013017766998515730000000000009997866753278501866643201751000006752339978782089901873420053100"]];
 const NAMES={mama:"Mama",inay:"Inay",papa:"Papa",lila:"Lila"},DUR=60;
-const subs=CUES.flatMap(([,a,b,w,c])=>{const n=c.reduce((x,y)=>x+y.length+6,0);let u=a;return c.map(x=>{const r={a:u,b:u+(b-a)*(x.length+6)/n,w,x};u=r.b;return r})});
-const talk=(t,w)=>CUES.some(c=>c[3]==w&&t>c[1]&&t<c[2]-.1)?.22+.7*Math.abs(Math.sin(t*10.5)*Math.cos(t*4.3+1)):0;
+const subs=CUES.flatMap(([,,,w,c])=>c.map(([x,a,b],i)=>({a,b:c[i+1]?c[i+1][1]:b+.35,w,x})));
+const talk=(t,w)=>{const c=CUES.find(c=>c[3]==w&&t>=c[1]&&t<c[2]);if(!c)return 0;const i=(t-c[1])*24|0,q=k=>+(c[5][k]||0);return Math.min(1,(q(i-1)+2*q(i)+q(i+1))/36*1.05)};
 const blk=(t,s)=>((t+s)%3.3)<.14?1:0,br=(t,s=0)=>Math.sin(t*2.1+s)*4;
 const cam=(cx,cy,z,s,ay=960)=>g(`translate(540 ${ay}) scale(${z}) translate(${-cx} ${-cy})`,s);
 const cloud=(x,y,s,c="#fff",o=.9)=>g(`translate(${x} ${y}) scale(${s})`,`<g opacity="${o}">`+el(0,0,120,38,c)+ci(-45,-25,45,c)+ci(25,-38,58,c)+"</g>");
