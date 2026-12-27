@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fil"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kailan Ka Uuwi, Ma?</title>
+<meta name="claude:search" content="Production kit in Filipino for a four-part animated family story about Lila. Has the script with timings, voice-over lines for AI Studio, picture and video prompts per scene, subtitles, and drawn character avatars. Each block has a Copy button. Also: storyboard, animation script, prompt pack.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Nunito+Sans:wght@400;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f2426);--ink:light-dark(#17302f,#eaf6f4);--soft:light-dark(#4b6462,#a9c4c1);--sky:light-dark(#8fdcd6,#14595a);--sun:light-dark(#ffd34d,#d99a1c);--pan:light-dark(#eefaf8,#183436);--line:light-dark(#c4e4e0,#2c5254);--btn:light-dark(#b8430c,#ff9d5c);--btnt:light-dark(#fff,#241005)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(36px,7vw,52px);font-weight:800}h2{font-size:clamp(29px,5vw,40px);font-weight:800}h3{font-size:21px;font-weight:600}
+p{margin:8px 0;max-width:68ch}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+.hero{background:var(--sky);padding-bottom:0;position:relative;overflow:hidden}
+.hero .in{position:relative}
+.sun{position:absolute;width:44vw;max-width:460px;aspect-ratio:1;border-radius:50%;background:var(--sun);right:-60px;top:-90px}
+.fam{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-top:20px;align-items:end}
+.fam svg{width:116%;margin-left:-8%;display:block}
+.fam figure{margin:0}.names{background:var(--btn);color:var(--btnt);padding:10px max(5vw,16px)}
+.names div{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));text-align:center;font-weight:700;max-width:1240px;margin:auto}
+nav{display:flex;gap:8px;padding:14px max(5vw,16px);overflow-x:auto;border-bottom:1px solid var(--line)}
+nav a{flex:none;color:var(--ink);font-weight:700;text-decoration:none;padding:10px 14px;border-radius:22px;background:var(--pan)}
+button{font:700 15px "Nunito Sans",system-ui,sans-serif;min-height:44px;padding:8px 16px;border:0;border-radius:22px;background:var(--btn);color:var(--btnt);cursor:pointer}
+button.q{background:none;color:var(--btn);box-shadow:inset 0 0 0 2px var(--btn)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.cast{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:28px;margin-top:22px}
+.c{display:grid;grid-template-columns:104px 1fr;gap:16px;align-items:start}
+.c>svg{width:104px;background:var(--sky);border-radius:16px}
+.c p{font-size:15px;margin:4px 0}
+.part:nth-of-type(even){background:var(--pan)}
+.sc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px 36px;padding:24px 0;border-top:2px solid var(--line);margin-top:22px}
+.sc h3{grid-column:1/-1}.sc h3 span{color:var(--soft);font:400 15px "Nunito Sans",sans-serif;margin-left:6px}
+.l{display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:center;padding:8px 0}
+.l small{color:var(--soft);font-size:14px}.l q{quotes:none;font-size:18px;font-weight:700;line-height:1.35;grid-column:1}
+.l button{grid-column:2;grid-row:1/3}
+.pr{font-size:15px;margin-bottom:14px}.pr p{margin:2px 0 6px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 ui-monospace,monospace;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;max-height:320px;overflow:auto;margin:10px 0 0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:28px;margin-top:24px}
+ol,ul{padding-left:22px;max-width:75ch}li{margin:8px 0}a{color:var(--btn)}
+#ok{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 20px;border-radius:22px;font-weight:700;visibility:hidden}
+#ok.on{visibility:visible}
+@media(max-width:700px){.sc{grid-template-columns:minmax(0,1fr)}.fam,.names div{grid-template-columns:repeat(3,minmax(0,1fr))}.names{display:none}.fam figcaption{display:block!important}}
+.fam figcaption{display:none;text-align:center;font-weight:700;background:var(--btn);color:var(--btnt);padding:4px;position:relative}
+</style></head><body>
+<header class="band hero"><div class="sun"></div><div class="in">
+<h1>Kailan Ka Uuwi, Ma?</h1>
+<p>Kuwento ni Lila sa apat na part, tig-iisang minuto. Nandito ang script, boses, subtitle, at mga prompt para sa picture, video at Claude animation.</p>
+<div class="fam" id="fam"></div></div></header>
+<div class="names"><div><span>Tatay</span><span>Inay</span><span>Papa</span><span>Lila</span><span>Primo</span><span>Mama</span></div></div>
+<nav aria-label="Mga bahagi"><a href="#paano">Paano gamitin</a><a href="#tauhan">Mga tauhan</a><a href="#part-1">Part 1</a><a href="#part-2">Part 2</a><a href="#part-3">Part 3</a><a href="#part-4">Part 4</a></nav>
+<main>
+<section class="band" id="paano"><div class="in"><h2>Boses muna, saka animation</h2>
+<ol>
+<li><b>Gawin ang boses sa <a href="https://aistudio.google.com">Google AI Studio</a>.</b> Buksan ang speech generation (Gemini TTS), piliin ang boses na nakasulat sa tabi ng linya, at i-paste ang kinopya sa “Kopyahin”. Kung may pagpipiliang language, piliin ang Filipino. Isang linya kada generate, dahil hanggang dalawang speaker lang ang kaya sa isang generate.</li>
+<li><b>I-save ang audio ayon sa pangalan,</b> tulad ng P1-S2-L1, para alam ni Claude kung saan ito ilalagay.</li>
+<li><b>I-paste kay Claude ang “Claude animation prompt” ng part.</b> Kasama na roon ang mga tauhan, eksena, oras at subtitle. I-attach ang mga audio at ang avatar SVG.</li>
+<li><b>Kunin ang video.</b> Ang ginagawa ni Claude ay animation na code, hindi AI-generated na video. Sa Claude Code, puwede mong ipa-render ito bilang MP4. Sa ordinaryong chat, i-screen record ang animation.</li>
+</ol>
+<p>Ang picture at video prompt ng bawat eksena ay para sa image o video AI, kung gusto mo ng mas detalyadong itsura. Kapag kinopya, kasama na ang buong itsura ng mga tauhan para hindi sila mag-iba-iba. Naka-vertical (9:16) ang lahat, pang-TikTok at Reels.</p></div></section>
+<section class="band" id="tauhan" style="background:var(--pan)"><div class="in"><h2>Mga tauhan at boses nila</h2><div class="cast" id="cast"></div></div></section>
+<div id="parts"></div>
+</main><div id="ok" role="status"></div>
+<script>
+/*DATA*/
+const STYLE="2D animated film still, original character design, soft hand-painted backgrounds, clean rounded line art, warm natural light, gentle emotional tone, contemporary Philippines setting, vertical 9:16, no text, no watermark";
+const C={
+lila20:{n:"Lila, 20",v:"Sulafat",d:"Lila, a cute 20-year-old Filipina woman with short chin-length ginger hair with bangs, round glasses, big brown eyes, light blush, mustard yellow shirt",s:"Young Filipina woman, 20, warm and honest. Natural conversational Tagalog, as if telling a close friend her life story. Unhurried, never theatrical."},
+lila15:{n:"Lila, 15–17",v:"Leda",d:"teenage Lila, a Filipina student with short chin-length ginger hair with bangs, round glasses, big brown eyes, white school blouse with a navy ribbon",s:"Filipina teenager, about 16, soft and a little shy. Natural Tagalog, holding back her feelings."},
+lila8:{n:"Lila, 8",v:"Laomedeia",d:"8-year-old Lila, a small Filipina schoolgirl with short ginger hair held by two yellow hair clips, round glasses, big brown eyes, white school blouse and navy skirt",s:"Little Filipina girl, 8, bright, high, playful voice. Natural childlike Tagalog."},
+primo:{n:"Primo",v:"Achird",d:"Primo, a young Filipino man with thick wavy black hair, warm brown skin, kind eyes, easy smile, green overshirt over a white tee",s:"Young Filipino man, about 20, friendly, gentle, a bit playful. Natural casual Tagalog."},
+mama:{n:"Mama",v:"Vindemiatrix",d:"Mama, a Filipina woman in her early 40s with long dark auburn hair, tired gentle eyes, small earrings, plum cardigan",s:"Filipina mother, early 40s, gentle and tender, with quiet guilt. Natural Tagalog, close to a whisper."},
+papa:{n:"Papa",v:"Algieba",d:"Papa, a Filipino man in his mid 40s with short black hair, light stubble, tanned skin, warm eyes, faded blue polo shirt",s:"Filipino father, mid 40s, low, warm and caring, simple and a little tired. Natural Tagalog."},
+inay:{n:"Inay (lola)",v:"Gacrux",d:"Inay, a Filipina grandmother in her late 60s with grey hair in a low bun, soft wrinkles, kind smile, floral pink duster house dress",s:"Filipina grandmother, late 60s, soft aged voice, loving and slow. Natural Tagalog."},
+tatay:{n:"Tatay (lolo)",v:"Algenib",d:"Tatay, a Filipino grandfather around 70 with thin white hair, white mustache, tanned wrinkled skin, light brown button shirt",s:"Filipino grandfather, about 70, gravelly, calm and gentle, slow. Natural Tagalog."}};
+C.mamaY={n:"Mama, bata pa",d:"young Mama, a Filipina woman in her mid 20s with long dark auburn hair, gentle eyes, plum cardigan"};
+C.papaY={n:"Papa, bata pa",d:"young Papa, a Filipino man in his late 20s with short black hair, clean shaven, tanned skin, warm eyes, blue polo shirt"};
+const N="lila20";
+// scene: [title, mood, [[who,text,narration?]], picture prompt, video prompt, characters, sound]
+const P=[
+{t:"Ang Pag-alis",s:[
+["Ang litrato sa dingding","tahimik, nag-iisip",[[N,"Ako si Lila. Kinse anyos ako nang mag-sink in sa akin ang totoo: lumaki akong wala si Mama.",1]],"Teenage Lila stands in a modest Filipino living room at dusk, looking up at a framed photo of her mother on a wooden wall, a small altar and an electric fan nearby. Seen from slightly behind.","Slow push-in toward the photo. Curtains sway, the fan turns, Lila blinks and lowers her eyes.",["lila15"],"soft piano, electric fan"],
+["Ang paalam","mabigat, malambing",[[N,"Kakaisang taon ko pa lang nang mag-abroad siya.",1],["mama","Para sa ’yo ’to, anak. Babalik si Mama."]],"Early morning outside a small Filipino house. Young Mama holds a suitcase and touches the cheek of a one-year-old baby with ginger hair in the arms of young Papa. A tricycle waits on the street.","Mama strokes the baby's cheek, turns and walks to the tricycle. The baby reaches out a hand. Camera slowly pulls back.",["mamaY","papaY"],"roosters, tricycle engine fading"],
+["Sa bahay ni Inay","mainit, payapa",[[N,"Naiwan ako kay Papa, at nakitira kami sa mga magulang niya.",1],["inay","Halika na, apo. Kakain na tayo."]],"Cozy Filipino kitchen at noon. Inay serves steaming rice, Tatay sets the plates, Papa lifts 8-year-old Lila onto her chair.","Steam rises from the rice, Inay waves Lila over, Tatay smiles. Gentle pan from left to right.",["inay","tatay","papa","lila8"],"plates, cooking, light guitar"],
+["Baon ni Papa","masigla, may lambing",[[N,"Siya ang nag-aasikaso ng gamit ko sa school, at nagbabalot ng baon ko.",1],["papa","Ubusin mo ’to, ha?"]],"Early morning at a kitchen table. Papa carefully wraps rice and egg in a banana leaf beside a small school bag and notebooks. Young Lila watches with her chin on the table.","Papa folds the banana leaf, ties it and puts it in the bag. Lila grins. Close-up on his hands, then tilt up to his face.",["papa","lila8"],"leaf rustle, morning birds"],
+["Ang ipit","nakakatawa, malambing",[[N,"Kahit lalaki siya, natuto siyang mag-ipit ng buhok ko.",1],["papa","Ayan! Pantay na ba?"],["lila8","Tabingi po, Papa!"]],"Papa kneels behind young Lila in front of a mirror, tongue out in concentration, fixing a yellow hair clip in her short ginger hair. The two clips are clearly uneven.","Papa clicks the clip in and looks proud. Lila checks the mirror, shakes her head, and both laugh.",["papa","lila8"],"clip click, laughter"],
+["Family Day","malungkot, tapos gumagaan",[[N,"Tuwing Family Day, kumpleto ang pamilya ng mga kaklase ko. Ako, hindi. Pero masaya pa rin ako, kasi may Papa ako.",1]],"A Filipino elementary school yard with colourful banderitas. Complete families stand in the background. In the foreground young Lila holds Papa's hand and looks up at him, smiling.","Lila looks at the other families, a little sad. Papa squeezes her hand and lifts her onto his shoulders. Banderitas flutter, camera rises.",["lila8","papa"],"children playing, music swells"]]},
+{t:"Dalawang Uwi",s:[
+["Ang unang uwi","sabik, masaya",[[N,"Bilang ko sa daliri ang uwi ni Mama. Ang una, noong Grade three ako.",1],["lila8","Mama! Andito na po kayo!"]],"Busy arrival area of a Philippine airport. Young Lila runs with open arms toward Mama, who kneels beside a luggage cart with a taped balikbayan box. Papa stands behind.","Lila runs into Mama's arms and Mama hugs her tight. The camera circles slowly. Papa stays behind, his smile uncertain.",["lila8","mama","papa"],"airport ambience, hopeful strings"],
+["Sa likod ng pinto","masakit, mabagal",[[N,"Akala ko, mabubuo na kami. Pero doon na sila naghiwalay ni Papa. At hindi na sila nagkabalikan.",1]],"Night in a dark hallway. Young Lila hugs a pillow and sits by a half-open door. Warm light spills out, with the silhouettes of Mama and Papa standing apart, backs turned.","The two silhouettes slowly move apart. The strip of light on Lila's face narrows as the door closes.",["lila8","mama","papa"],"muffled voices, crickets, door closing"],
+["Ang eroplano","umaasa, nag-iisip",[[N,"Inisip ko na lang na umalis siya para may panggastos kami araw-araw, at para makapasok ako sa school.",1]],"Teenage Lila sits on the front steps of the house with a school bag on her lap, looking up at a small airplane crossing an orange late-afternoon sky.","The airplane crosses the sky and leaves a trail. Wind moves Lila's hair. Slow tilt from Lila up to the clouds.",["lila15"],"distant airplane, wind"],
+["Ang ikalawang uwi","naiilang, may tampo",[[N,"Grade eleven na ako nang umuwi siya ulit.",1],["mama","Ang laki mo na, anak."],["lila15","Ang tagal n’yo po kasing nawala, Ma."]],"Mama and teenage Lila face each other at the gate of the house, a suitcase between them. Mama reaches toward Lila's cheek, Lila looks down.","Mama lifts her hand and hesitates. Lila looks up with wet eyes and gives a small smile. Slow push-in on both.",["mama","lila15"],"gate creak, single piano notes"],
+["Dumalang ang tawag","nag-aalala, malungkot",[[N,"Makalipas ang isang taon mula nang bumalik siya sa abroad, dumalang ang tawag. Minsan na lang ang padala.",1]],"Teenage Lila lies on her bed at night, her face lit by a phone showing a chat with no new messages. A calendar hangs on the wall.","Calendar pages flip in the wind. The phone light goes dark on Lila's face. Slow push-in on the screen, which shows no readable text.",["lila15"],"phone buzz that stops, clock ticking"],
+["Pambaon","masakit, tapos matatag",[[N,"Sabi nila, inuuna raw niya ang sariling luho. Masakit marinig. Kaya ako na ang naghanap ng pambaon.",1]],"Teenage Lila sits at a small desk counting coins from a glass jar beside her schoolbooks, tired but determined, with a desk lamp on.","She drops coins one by one into her palm, wipes her glasses, takes a breath and closes her fist. Close-up on the coins.",["lila15"],"coins, music turns steady"]]},
+{t:"Si Primo",s:[
+["Kaklase","kinikilig, magaan",[[N,"Grade twelve ako nang mas makilala ko si Primo, kaklase ko noong Grade eleven.",1],["primo","Lila, sabay na tayo?"]],"A Filipino high school corridor in the afternoon. Primo, in a white school polo, waits by the classroom door with a shy smile. Teenage Lila hugs her books.","Primo scratches his wavy hair and nods toward the gate. Lila pushes up her glasses and they walk side by side.",["primo","lila15"],"school bell, light ukulele"],
+["Date tuwing Biyernes","masaya, simple",[[N,"Wala kaming pera. Pero ’pag may naitabi akong baon, may date kami tuwing Biyernes.",1],["primo","Hati tayo sa fishball!"]],"Dusk at a Filipino street food cart with glowing bulbs. Teenage Lila and Primo in school uniforms share one cup of fishballs, jeepneys passing behind.","Primo offers a stick of fishball, Lila laughs. Steam rises and jeepney lights streak past. Gentle handheld feel.",["lila15","primo"],"sizzling oil, jeepney, laughter"],
+["Pagkatapos ng graduation","may pag-asa",[[N,"Pagka-graduate, tumigil siya at nagtrabaho. Ako ang nagpatuloy sa pag-aaral.",1],["primo","Mag-aral ka lang, Lila."]],"Outside a school after graduation. Lila and Primo wear white togas. Primo holds a folder of job papers and Lila holds a college form. Two paths lead away behind them.","Graduation caps fall softly around them. Primo taps Lila's form and smiles. The camera pulls back to show the two paths.",["lila20","primo"],"applause fading, guitar"],
+["Ang bagong trabaho","gumagaan, masaya",[[N,"Sampung libo lang ang sahod niya noon. Nang lumipat siya ng trabaho, naging sisenta mil kada buwan. Guminhawa kami.",1]],"Split scene. On the left Primo rides a crowded jeepney, tired. On the right he works at a tidy desk with a laptop, Lila beside him with groceries and a big smile.","Wipe from the tired left scene to the bright right scene. Primo turns the laptop to Lila and they high-five.",["primo","lila20"],"jeepney to keyboard typing, upbeat music"],
+["Naglayas si Papa","biglang tahimik, takot",[[N,"Pero tumigil magpadala si Mama. At si Papa, naglayas.",1],["lila20","Papa? Nasaan ka?"]],"Rainy evening. Lila stands at the open door of an empty bedroom with an open cabinet and bare hangers. A faded blue polo lies on the bed.","A hanger swings slowly. Lila steps in, picks up the blue polo and holds it to her chest. Rain runs down the window.",["lila20"],"music stops, rain"],
+["Hindi nag-iisa","malambing, may ginhawa",[[N,"Second year ako, at si Primo na lang ang naaasahan ko. Siya ang nagpaaral sa akin.",1],["primo","Hindi ka nag-iisa."]],"Lila in a college uniform and Primo sit on a bench under a streetlight after the rain, sharing a jacket. Primo hands her an envelope for tuition.","Lila rests her head on Primo's shoulder. Streetlight reflections ripple in a puddle. Slow pull back.",["lila20","primo"],"last raindrops, warm strings"]]},
+{t:"Sariling Paa",s:[
+["Tumigil muna","mabigat, tapat",[[N,"Natapos ko ang second year, pero kinapos na kami sa budget. Kaya tumigil ako at naghanap ng trabaho.",1]],"Lila sits at a table with bills and a calculator, slowly closing a college textbook. Her uniform hangs on the wall behind her.","She closes the book, puts it on a shelf and opens a phone to look for jobs. Slow push-in, light moves from evening to morning.",["lila20"],"calculator taps, soft piano"],
+["Ang resort","pagod, may miss",[[N,"Housekeeping sa resort, malayo sa city namin. Pagsubok ’yon sa amin ni Primo.",1],["primo","Kumain ka na ba?"]],"A seaside Philippine resort room. Lila, in a neat teal housekeeping uniform, smooths white bedsheets with her phone propped on the table in a video call with Primo. The sea shows through the window.","Lila shakes out a sheet that billows like a wave, then turns to the phone and smiles. Primo waves on the screen.",["lila20","primo"],"waves, sheet flapping, video call tone"],
+["Sariling pera","proud, gumagaan",[[N,"Pero habang tumatagal, natutuwa na ako. May sarili na akong pera, at hindi na lang ako umaasa.",1]],"Lila in her teal uniform stands on a beach at sunrise holding a pay envelope to her chest, eyes closed, smiling.","The sun rises, wind moves her ginger hair, she opens her eyes and laughs. The camera circles her slowly.",["lila20"],"waves, music opens up"],
+["Para kina Inay at Tatay","masaya, puno ng pasasalamat",[[N,"Nakakakain na kami ni Primo sa labas, at ako na ang nagbabayad ng kuryente nina Inay.",1],["tatay","Salamat, apo."]],"The family home in the evening, brightly lit. Lila and Primo hand gift bags and restaurant takeout to Inay and Tatay at the table. An electric bill marked paid sits beside a wallet.","Inay opens a bag and covers her mouth with joy. Tatay pats Lila's head. The ceiling bulb glows warmer.",["lila20","primo","inay","tatay"],"laughter, paper bags, light switch"],
+["Si Papa sa telepono","umiiyak sa tuwa",[[N,"Isang taong nawala si Papa. Ngayon, nakausap ko na siya.",1],["papa","Anak, kumusta ka na?"],["lila20","Pa… buti, ayos ka lang."]],"Split screen of a phone call. Lila sits on her bed crying and smiling with the phone at her ear. Papa stands by a window in a simple, tidy room with a soft smile.","Tears roll under Lila's glasses as she laughs. Papa wipes his eyes. The line between the two frames slowly fades.",["lila20","papa"],"phone ring, the guitar theme from Part 1"],
+["Pasko at Bagong Taon","umaasa, bitin",[[N,"Bente anyos na ako. Dumaan ang Pasko at Bagong Taon, pero wala pa ring paramdam si Mama.",1],["lila20","Ma… kailan ka uuwi?"]],"New Year's Eve night. Lila stands at a window with a glowing parol star lantern, holding her phone. Fireworks are reflected in her glasses, and the framed photo of Mama is beside her.","Fireworks bloom in the reflection. Lila looks at the phone, then up at the sky. The camera pulls back through the window until the parol is a small light. Fade to black.",["lila20"],"distant fireworks, final piano note"]]}];
+/*END*/
+{
+// Subtitles: each scene is 10 s; line time is shared by text length, with a short gap between lines.
+const cues=p=>P[p].s.map((s,i)=>{const L=s[2],tot=L.reduce((a,l)=>a+l[1].length,0),av=9.4-.3*(L.length-1);let t=i*10+.3;
+ return L.map((l,j)=>{const d=av*l[1].length/tot,a=t;t+=d+.3;
+  const ch=[];let c="";const n=Math.ceil(l[1].length/52),max=l[1].length/n+6;
+  for(const w of l[1].split(" ")){if(c&&(c+" "+w).length>max){ch.push(c);c=w}else c=c?c+" "+w:w}
+  ch.push(c);const cl=ch.reduce((x,y)=>x+y.length,0);let u=a;
+  return{who:l[0],text:l[1],nar:!!l[2],a,b:a+d,id:`P${p+1}-S${i+1}-L${j+1}`,subs:ch.map(x=>{const r={a:u,b:u+d*x.length/cl,x};u=r.b;return r})}})});
+const ts=t=>{const m=Math.round(t*1000);return`00:00:${String(m/1000|0).padStart(2,0)},${String(m%1000).padStart(3,0)}`};
+const srt=p=>cues(p).flat().flatMap(l=>l.subs).map((s,i)=>`${i+1}\n${ts(s.a)} --> ${ts(s.b)}\n${s.x}\n`).join("\n");
+const mmss=t=>`0:${String(Math.floor(t)).padStart(2,0)}`;
+const chars=k=>k.map(x=>C[x].d).join(". ");
+const pic=s=>`${s[3]}\n\nCharacters (if the scene names different clothes, follow the scene): ${chars(s[5])}.\n\nStyle: ${STYLE}.`;
+const vid=s=>`10-second animated shot. ${s[3]}\n\nMotion: ${s[4]}\n\nCharacters (if the scene names different clothes, follow the scene): ${chars(s[5])}.\n\nSound: ${s[6]}. No on-screen text; keep faces, hair and clothes the same throughout.\n\nStyle: ${STYLE}.`;
+const tts=l=>`Voice style: ${C[l.who].s}${l.nar?" This line is narration.":" This line is spoken dialogue."} Emotion: ${l.mood}.\n\nRead only this line, in Tagalog:\n${l.text}`;
+const master=p=>{const q=cues(p),u=[...new Set(P[p].s.flatMap(s=>s[5]))];return`Gumawa ka ng 2D animation na eksaktong 60 segundo: "Kailan Ka Uuwi, Ma?" Part ${p+1}: ${P[p].t}.
+
+FORMAT
+- Isang HTML file, vertical 1080x1920, SVG at CSS/JavaScript animation. May Play at Restart button.
+- 6 eksena, tig-10 segundo, may malambot na transition. Lahat ng galaw ay nakabase sa iisang timeline (oras sa segundo) para sabay ang animation, audio at subtitle.
+- Style: ${STYLE.replace(", no text, no watermark","")}.
+- Lagyan ng buhay ang mga tauhan: kumukurap, humihinga, at gumagalaw ang bibig habang sila ang nagsasalita. Sa narration, huwag igalaw ang bibig.
+- Gamitin ang naka-attach na avatar SVG kung mayroon, para pare-pareho ang itsura.
+- Unang 1.5 segundo: maliit na title na "Part ${p+1}: ${P[p].t}" sa itaas.
+
+SUBTITLE
+- Tagalog, malaki at bilugang puting letra na may madilim na outline, nasa ibabang bahagi pero hindi natatakpan ng buttons ng TikTok. Isang subtitle kada oras, ayon sa mga linya sa ibaba.
+
+AUDIO
+- I-attach ko ang mga voice over na may pangalang gaya ng P${p+1}-S1-L1. Patugtugin ang bawat isa sa oras na nakasulat. Kung wala pang audio, gawin pa rin ang animation at subtitle, at huwag gumamit ng ibang boses.
+- Tantiya lang ang mga oras. Kapag may audio na, isabay ang subtitle at bibig sa tunay na haba ng audio.
+- Kung mas mahaba ang audio kaysa sa oras nito, sabihin mo sa akin; huwag putulin.
+
+MGA TAUHAN (kung may ibang damit na nakasulat sa eksena, iyon ang sundin)
+${u.map(k=>`- ${C[k].n}: ${C[k].d}`).join("\n")}
+
+MGA EKSENA
+${P[p].s.map((s,i)=>`Eksena ${i+1} (${i*10}s-${i*10+10}s): ${s[0]}\nLarawan: ${s[3]}\nGalaw: ${s[4]}\nTunog: ${s[6]}\n${q[i].map(l=>`${l.id} | ${l.a.toFixed(1)}s-${l.b.toFixed(1)}s | ${C[l.who].n}${l.nar?" (narration)":""}: "${l.text}"`).join("\n")}`).join("\n\n")}
+${p==3?"\nWAKAS\nSa huling segundo, dahan-dahang dumilim. Ipakita ang: \"Kailan Ka Uuwi, Ma?\"":""}`};
+
+// Avatars
+const av=k=>{const A={
+lila:{sk:"#f6cfa9",sh:"#e6ae83",h:"#e8762c",hd:"#bd5416",t:"#f3bd36",td:"#d99a17",back:"M54 122C46 44 86 24 122 24s78 22 68 98c-1 28 2 44 6 54-22 12-46 6-46 6H92s-26 6-48-6c6-12 10-30 10-54Z",front:"M64 116C62 62 88 42 122 42c36 0 56 24 54 74-8-10-12-20-14-32-8 8-22 12-36 12 4-4 6-8 7-12-14 12-34 16-50 14-9 4-15 10-19 18Z",g:1,lash:1},
+primo:{sk:"#dda374",sh:"#c28455",h:"#2b2023",hd:"#18100f",t:"#4c9a69",td:"#357a50",back:"M62 128C46 110 50 88 56 80c-6-20 10-38 26-38 6-16 30-22 42-12 18-10 40 0 44 16 18 4 26 24 18 40 8 14 4 32-8 42Z",front:"M66 114c-8-14-4-26 2-32-2-18 14-26 24-22 6-12 24-14 32-6 12-8 30-2 34 10 14 2 20 16 16 26 6 8 4 18 0 24-6-6-8-14-8-22-10 4-18 0-22-8-6 10-20 12-28 4-6 10-20 12-28 6-4 10-12 12-16 10-2 4-4 8-6 10Z",tee:1,brow:4},
+mama:{sk:"#efc39a",sh:"#d9a077",h:"#6e2f26",hd:"#4b1c18",t:"#8a4a7d",td:"#6b3461",back:"M56 116C48 46 84 26 120 26s74 20 66 92c0 50 8 82 16 112-26 14-54 6-54 6H92s-30 8-54-6c12-34 18-70 18-114Z",front:"M66 122C60 66 88 44 116 44c38-2 62 26 58 78-8-26-28-42-54-58-8 24-34 36-54 58Z",lash:1,ear:1,tired:1},
+papa:{sk:"#d39a6c",sh:"#b67c4e",h:"#231d20",hd:"#120e10",t:"#6f9fc4",td:"#527fa3",back:"M64 118C52 58 84 34 120 34s70 24 58 84Z",front:"M66 112C58 64 84 42 120 42c40 0 60 26 54 70-6-8-8-18-10-28-26 4-56-2-74-10-10 8-18 20-24 38Z",collar:1,stub:1,brow:4.5},
+inay:{sk:"#e8bb93",sh:"#cf9b73",h:"#b9b6bd",hd:"#908c97",t:"#e58aa0",td:"#c96a83",back:"M58 116C50 52 86 32 120 32s72 22 62 84c-2 20-8 34-16 44H76c-10-10-16-26-18-44Z",front:"M66 114C62 66 88 46 119 46s60 20 55 68c-8-24-28-42-54-52-24 10-46 28-54 52Z",lash:1,bun:1,wr:1,fl:1},
+tatay:{sk:"#cf9a70",sh:"#b27c54",h:"#f1f0ee",hd:"#cfccc8",t:"#c39a6b",td:"#a27b4e",back:"M62 128c-10-34-4-60 14-72l88 0c18 12 24 40 14 72Z",front:"M66 104c-2-30 14-54 54-56 38 0 58 24 54 56-6-12-10-22-18-30-24-8-50-8-72 0-8 8-14 18-18 30Z",collar:1,must:1,wr:1,brow:4}}[k];
+const b=A.brow||3,e=x=>`<ellipse cx="${x}" cy="130" rx="8" ry="${A.tired||A.wr?8.5:10.5}" fill="#3a2119"/><circle cx="${x+3}" cy="126" r="3.2" fill="#fff"/><circle cx="${x-3}" cy="134" r="1.6" fill="#fff" opacity=".7"/>${A.lash?`<path d="M${x-10} 124q10-10 20 0" fill="none" stroke="#3a2119" stroke-width="3.4" stroke-linecap="round"/>`:""}`;
+return`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 280" role="img" aria-label="Avatar ni ${k}">${A.bun?`<circle cx="172" cy="52" r="25" fill="${A.hd}"/><path d="M152 46q20-18 38 4" stroke="${A.h}" stroke-width="6" fill="none"/>`:""}<path d="${A.back}" fill="${A.hd}"/>
+<path d="M22 280c2-54 34-70 72-76h52c38 6 70 22 72 76Z" fill="${A.t}"/><path d="M150 205c36 6 66 22 68 75h-42c4-30-4-56-26-75Z" fill="${A.td}"/>
+${A.tee?`<path d="M88 205l12 75h40l12-75Z" fill="#fff"/>`:""}${A.fl?[[56,244],[88,262],[122,250],[158,264],[190,246]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="8" fill="#fff" opacity=".85"/><circle cx="${x}" cy="${y}" r="3" fill="#f3bd36"/>`).join(""):""}
+<path d="M100 172v32c0 24 40 24 40 0v-32Z" fill="${A.sh}"/>${A.collar?`<path d="M96 200l-14 10 24 28 14-18 14 18 24-28-14-10-24 20Z" fill="${A.td}"/>`:""}
+<circle cx="65" cy="132" r="11" fill="${A.sh}"/><circle cx="175" cy="132" r="11" fill="${A.sh}"/>${A.ear?`<circle cx="64" cy="148" r="4" fill="#f3bd36"/><circle cx="176" cy="148" r="4" fill="#f3bd36"/>`:""}
+<path d="M66 116c0-46 24-66 54-66s54 20 54 66c0 42-24 74-54 74s-54-32-54-74Z" fill="${A.sk}"/>${A.stub?`<path d="M71 146c8 12 24 9 49 9s41 3 49-9c-8 27-26 44-49 44s-41-17-49-44Z" fill="#5a3a2a" opacity=".2"/>`:""}
+<ellipse cx="82" cy="150" rx="11" ry="6.5" fill="#f0705a" opacity=".32"/><ellipse cx="158" cy="150" rx="11" ry="6.5" fill="#f0705a" opacity=".32"/>
+${e(97)}${e(143)}${A.wr?`<path d="M80 143q6 5 13 4M160 143q-6 5-13 4M88 158q-5 6-4 13M152 158q5 6 4 13" fill="none" stroke="${A.sh}" stroke-width="2.6" stroke-linecap="round"/>`:""}
+<path d="M86 111q10-7 21-2M154 111q-10-7-21-2" fill="none" stroke="${A.hd}" stroke-width="${b}" stroke-linecap="round"/><path d="M118 146q4 4 7 0" fill="none" stroke="${A.sh}" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M106 164q14 ${A.tired?9:15} 28 0" fill="none" stroke="#8c3a31" stroke-width="3.6" stroke-linecap="round"/>${A.must?`<path d="M120 153c-10-6-24 0-28 9 12 3 22 1 28-3 6 4 16 6 28 3-4-9-18-15-28-9Z" fill="${A.h}"/>`:""}
+<path d="${A.front}" fill="${A.h}"/>${A.g?`<g fill="#fff" fill-opacity=".18" stroke="#4a2a20" stroke-width="4"><circle cx="96" cy="131" r="20"/><circle cx="144" cy="131" r="20"/><path d="M116 129q4-4 8 0M76 128l-9-3M164 128l9-3" fill="none"/></g>`:""}</svg>`};
+
+const $=i=>document.getElementById(i),store=[];
+const btn=(t,label,q)=>`<button type="button" class="${q?"q":""}" data-c="${store.push(t)-1}">${label}</button>`;
+const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+$("fam").innerHTML=["tatay","inay","papa","lila","primo","mama"].map(k=>`<figure>${av(k)}<figcaption>${k[0].toUpperCase()+k.slice(1)}</figcaption></figure>`).join("");
+const role={lila:["lila20","lila15","lila8"],primo:["primo"],mama:["mama"],papa:["papa"],inay:["inay"],tatay:["tatay"]};
+const desc={lila:"Bida at narrator. Maikling ginger na buhok, bilog na salamin.",primo:"Boyfriend ni Lila. Wavy ang buhok, mabait at palabiro.",mama:"Nasa abroad. Mahaba ang buhok, pagod pero malambing.",papa:"Nagpalaki kay Lila. Simple at maalaga.",inay:"Lola ni Lila, nanay ni Papa.",tatay:"Lolo ni Lila, tatay ni Papa."};
+$("cast").innerHTML=Object.keys(role).map(k=>`<div class="c">${av(k)}<div><h3>${k[0].toUpperCase()+k.slice(1)}</h3><p>${desc[k]}</p>${role[k].map(r=>`<p>${k=="lila"?C[r].n+": ":"Boses: "}<b>${C[r].v}</b></p>`).join("")}<div class="row">${role[k].map(r=>btn(`Character reference sheet of ${C[r].d}. Full body front view, side view and back view, plus four facial expressions: happy, sad, worried, crying. Plain light background, same face and outfit in every view.\n\nStyle: ${STYLE.replace("vertical 9:16","horizontal 16:9")}.`,k=="lila"?"Prompt, "+C[r].n.split(", ")[1]:"Avatar prompt")).join("")}${btn(av(k),"Avatar SVG",1)}</div></div></div>`).join("");
+$("parts").innerHTML=P.map((p,i)=>{const q=cues(i),m=master(i),s=srt(i);return`<section class="band part" id="part-${i+1}"${i%2?' style="background:var(--pan)"':""}><div class="in"><h2>Part ${i+1}: ${p.t}</h2>${p.s.map((x,j)=>`<div class="sc"><h3>${j+1}. ${x[0]}<span>${mmss(j*10)}–${j==5?"1:00":mmss(j*10+10)}, ${x[1]}</span></h3><div>${q[j].map(l=>`<div class="l"><small>${l.id}, ${C[l.who].n}${l.nar?" (narrator)":""}, boses ${C[l.who].v}</small><q>${l.text}</q>${btn(tts({...l,mood:x[1]}),"Kopyahin",1)}</div>`).join("")}</div><div><div class="pr"><b>Picture</b><p>${x[3]}</p>${btn(pic(x),"Picture prompt")}</div><div class="pr"><b>Video</b><p>${x[4]}</p>${btn(vid(x),"Video prompt")}</div></div></div>`).join("")}<div class="two"><div><h3>Claude animation prompt</h3><div class="row">${btn(m,"Kopyahin ang buong prompt")}</div><pre tabindex="0">${esc(m)}</pre></div><div><h3>Subtitle (SRT)</h3><div class="row">${btn(s,"Kopyahin ang subtitle")}</div><pre tabindex="0">${esc(s)}</pre></div></div></div></section>`}).join("");
+let tm;const say=t=>{$("ok").textContent=t;$("ok").classList.add("on");clearTimeout(tm);tm=setTimeout(()=>$("ok").classList.remove("on"),1800)};
+document.addEventListener("click",async e=>{const b=e.target.closest("[data-c]");if(!b)return;const t=store[b.dataset.c];
+ try{await navigator.clipboard.writeText(t);say("Nakopya na")}catch{const a=document.createElement("textarea");a.value=t;document.body.append(a);a.select();const ok=document.execCommand("copy");a.remove();say(ok?"Nakopya na":"Hindi makopya sa browser na ito")}});
+window.kit={srt,cues,master,store,av,P};
+}
+</script></body></html>
